@@ -1,0 +1,6 @@
+com\revcart\notification\service\NotificationService.class
+com\revcart\notification\entity\Notification.class
+com\revcart\notification\NotificationServiceApplication.class
+com\revcart\notification\service\EmailService.class
+com\revcart\notification\controller\NotificationController.class
+com\revcart\notification\repository\NotificationRepository.class

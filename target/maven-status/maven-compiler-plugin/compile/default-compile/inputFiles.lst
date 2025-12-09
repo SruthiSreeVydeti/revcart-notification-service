@@ -1,0 +1,6 @@
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\controller\NotificationController.java
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\entity\Notification.java
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\NotificationServiceApplication.java
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\repository\NotificationRepository.java
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\service\EmailService.java
+D:\RevCart-Microservices\backend-services\notification-service\src\main\java\com\revcart\notification\service\NotificationService.java
